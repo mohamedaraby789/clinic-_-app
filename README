@@ -1,1 +1,29 @@
-FLUTTER APP DENTAL CLINIC
+# Dental Clinic App 🦷
+
+A Flutter application for an online dental clinic. Patients upload a photo of their teeth and describe the problem, get a diagnosis from a specialist doctor, browse doctors and prices, and follow up on their cases.
+
+## Live demo
+https://mohamedaraby789.github.io/
+
+## Features
+- Upload a photo of your teeth with a description of the problem
+- Browse specialist doctors, their prices, and book an appointment
+- Track all submitted cases and their diagnoses
+
+## Tech stack
+- Flutter / Dart
+- Runs on Android, iOS and the web
+
+## Getting started
+flutter pub get
+flutter run
+
+To build the web version:
+flutter build web
+
+## Project structure
+- lib/ : application source code
+- pubspec.yaml : dependencies and project configuration
+
+## Course
+Mobile Application course project.
